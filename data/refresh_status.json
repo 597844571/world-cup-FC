@@ -2,14 +2,14 @@
   "enabled": true,
   "interval_seconds": 14400,
   "running": false,
-  "last_started_at": "2026-12-24T20:57:02+00:00",
-  "last_finished_at": "2026-12-24T20:57:37+00:00",
+  "last_started_at": "2026-12-25T03:54:14+00:00",
+  "last_finished_at": "2026-12-25T03:54:54+00:00",
   "last_ok": true,
   "last_error": null,
-  "runs": 834,
+  "runs": 835,
   "last_summary": {
     "reason": "github-actions",
-    "fixtures": 208,
+    "fixtures": 104,
     "selected_matches": 4,
     "refreshed": [
       {
@@ -61,9 +61,18 @@
     },
     "logs_removed": 0,
     "public_meta": {
-      "source": "https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json",
-      "count": 104,
-      "errors": []
+      "source": null,
+      "count": 0,
+      "errors": [
+        {
+          "source": "https://raw.githubusercontent.com/openfootball/worldcup.json/master/2026/worldcup.json",
+          "error": "HTTP Error 503: Backend.max_conn reached"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/openfootball/worldcup.json/master/worldcup/2026/worldcup.json",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
     },
     "sporttery_meta": {
       "source": "https://webapi.sporttery.cn/gateway/uniform/football/getMatchListV1.qry?clientCode=3001",
