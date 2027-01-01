@@ -2,11 +2,11 @@
   "enabled": true,
   "interval_seconds": 14400,
   "running": false,
-  "last_started_at": "2026-12-31T19:15:09+00:00",
-  "last_finished_at": "2026-12-31T19:16:44+00:00",
+  "last_started_at": "2027-01-01T01:01:06+00:00",
+  "last_finished_at": "2027-01-01T01:01:46+00:00",
   "last_ok": true,
   "last_error": null,
-  "runs": 857,
+  "runs": 858,
   "last_summary": {
     "reason": "github-actions",
     "fixtures": 208,
@@ -68,7 +68,7 @@
     "sporttery_meta": {
       "source": "https://webapi.sporttery.cn/gateway/uniform/football/getMatchListV1.qry?clientCode=3001",
       "count": 0,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 567: Unknown Status"
     },
     "aicai_meta": {
       "source": "https://sport.ttyingqiu.com/sportdata/f",
