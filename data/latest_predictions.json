@@ -1,14 +1,14 @@
 {
-  "captured_at": "2027-01-01T11:59:39+00:00",
+  "captured_at": "2027-01-01T19:32:24+00:00",
   "refresh_status": {
     "enabled": true,
     "interval_seconds": 14400,
     "running": false,
-    "last_started_at": "2027-01-01T11:58:55+00:00",
-    "last_finished_at": "2027-01-01T11:59:39+00:00",
+    "last_started_at": "2027-01-01T19:31:55+00:00",
+    "last_finished_at": "2027-01-01T19:32:24+00:00",
     "last_ok": true,
     "last_error": null,
-    "runs": 859,
+    "runs": 860,
     "last_summary": {
       "reason": "github-actions",
       "fixtures": 208,
@@ -88,7 +88,7 @@
       "kickoff": "2026-06-11T00:00:00",
       "sporttery_handicap": null,
       "summary": {
-        "main_lean": "Mexico",
+        "main_lean": "South Africa",
         "score_group": [
           "1-1",
           "1-0",
@@ -111,7 +111,7 @@
           "comparison": [
             {
               "dimension": "赛果方向",
-              "main": "Mexico",
+              "main": "South Africa",
               "side": "未录入",
               "relation": "无支线对比"
             },
@@ -138,39 +138,39 @@
           "用于国家队近期硬表现修正。缺失时只靠排名，容易低估状态变化。"
         ],
         "gap_level": "一致",
-        "reference": "最终模型倾向 Mexico；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 35.7% / 30.7% / 33.6%；数据状态为 只适合观察，低置信参考。"
+        "reference": "最终模型倾向 South Africa；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 33.6% / 30.7% / 35.7%；数据状态为 只适合观察，低置信参考。"
       },
       "market_scenario": {
         "probabilities": {
-          "home": 0.3549,
-          "draw": 0.2898,
-          "away": 0.3554
+          "home": 0.3554,
+          "draw": 0.2897,
+          "away": 0.3549
         },
         "top_scores": [
           {
             "score": "1-1",
-            "probability": 0.1381,
+            "probability": 0.1382,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1087,
+            "probability": 0.1088,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0997,
+            "probability": 0.0998,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0996,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -184,7 +184,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0717,
+            "probability": 0.0718,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -208,27 +208,27 @@
           "exact": [
             {
               "goals": "0",
-              "probability": 0.0996
+              "probability": 0.0997
             },
             {
               "goals": "1",
-              "probability": 0.2085
+              "probability": 0.2086
             },
             {
               "goals": "2",
-              "probability": 0.2645
+              "probability": 0.2647
             },
             {
               "goals": "3",
-              "probability": 0.2019
+              "probability": 0.2017
             },
             {
               "goals": "4",
-              "probability": 0.1266
+              "probability": 0.1265
             },
             {
               "goals": "5",
-              "probability": 0.0613
+              "probability": 0.0612
             },
             {
               "goals": "6",
@@ -242,7 +242,7 @@
           "ranges": [
             {
               "range": "0-1",
-              "probability": 0.3081
+              "probability": 0.3084
             },
             {
               "range": "2-3",
@@ -250,7 +250,7 @@
             },
             {
               "range": "4+",
-              "probability": 0.2255
+              "probability": 0.2252
             }
           ],
           "most_likely": "2",
@@ -258,8 +258,8 @@
           "low_score_risk": "中",
           "high_score_risk": "低"
         },
-        "over_25": 0.4274,
-        "btts": 0.4921,
+        "over_25": 0.4269,
+        "btts": 0.4922,
         "confidence": 48
       },
       "sporttery": {
@@ -274,53 +274,24 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 3.723,
+              "sp": 3.681,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.301,
+              "model_prob": 0.3009,
               "market_prob": 0.2891,
-              "fair_sp": 3.322,
-              "implied_prob": 0.2686,
-              "value_gap": 0.0324,
-              "ev": 0.1206,
+              "fair_sp": 3.323,
+              "implied_prob": 0.2717,
+              "value_gap": 0.0293,
+              "ev": 0.1077,
               "risk_score": 34,
               "risk_level": "中低",
-              "kelly": 0.0443,
+              "kelly": 0.0402,
               "stake_pct": 0.01,
               "decision": "可小注",
               "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0866,
-              "raw_model_prob": 0.3074,
-              "market_model_gap": 0.0183,
-              "action_score": 92.21,
-              "action_tier": "主推",
-              "action_reason": "价值、风险和玩法稳定性较均衡"
-            },
-            {
-              "match_id": "AUTO_C8AA7C9935",
-              "play_type": "胜平负",
-              "selection": "胜",
-              "pool_code": "HAD",
-              "single_allowed": true,
-              "allup_allowed": true,
-              "min_legs": 1,
-              "sp": 3.036,
-              "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3559,
-              "market_prob": 0.3546,
-              "fair_sp": 2.81,
-              "implied_prob": 0.3294,
-              "value_gap": 0.0265,
-              "ev": 0.0805,
-              "risk_score": 33,
-              "risk_level": "中低",
-              "kelly": 0.0395,
-              "stake_pct": 0.0099,
-              "decision": "可小注",
-              "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0475,
-              "raw_model_prob": 0.3566,
-              "market_model_gap": 0.002,
-              "action_score": 88.88,
+              "risk_adjusted_score": 0.0737,
+              "raw_model_prob": 0.3073,
+              "market_model_gap": 0.0182,
+              "action_score": 90.53,
               "action_tier": "主推",
               "action_reason": "价值、风险和玩法稳定性较均衡"
             },
@@ -332,53 +303,83 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 3.021,
+              "sp": 3.002,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3431,
-              "market_prob": 0.3563,
-              "fair_sp": 2.914,
-              "implied_prob": 0.331,
-              "value_gap": 0.0121,
-              "ev": 0.0366,
-              "risk_score": 34,
+              "model_prob": 0.3558,
+              "market_prob": 0.3545,
+              "fair_sp": 2.811,
+              "implied_prob": 0.3331,
+              "value_gap": 0.0227,
+              "ev": 0.0681,
+              "risk_score": 33,
               "risk_level": "中低",
-              "kelly": 0.0181,
-              "stake_pct": 0.0045,
+              "kelly": 0.034,
+              "stake_pct": 0.0085,
               "decision": "可小注",
               "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0026,
-              "raw_model_prob": 0.336,
-              "market_model_gap": -0.0203,
-              "action_score": 82.46,
+              "risk_adjusted_score": 0.0351,
+              "raw_model_prob": 0.3565,
+              "market_model_gap": 0.002,
+              "action_score": 87.27,
               "action_tier": "主推",
               "action_reason": "价值、风险和玩法稳定性较均衡"
             }
           ],
-          "support": [],
+          "support": [
+            {
+              "match_id": "AUTO_C8AA7C9935",
+              "play_type": "胜平负",
+              "selection": "胜",
+              "pool_code": "HAD",
+              "single_allowed": true,
+              "allup_allowed": true,
+              "min_legs": 1,
+              "sp": 2.985,
+              "sp_source": "market_h2h_proxy",
+              "model_prob": 0.3433,
+              "market_prob": 0.3565,
+              "fair_sp": 2.913,
+              "implied_prob": 0.335,
+              "value_gap": 0.0083,
+              "ev": 0.0247,
+              "risk_score": 34,
+              "risk_level": "中低",
+              "kelly": 0.0124,
+              "stake_pct": 0.0031,
+              "decision": "观察",
+              "reason": "EV为正但不足玩法门槛",
+              "risk_adjusted_score": -0.0093,
+              "raw_model_prob": 0.3362,
+              "market_model_gap": -0.0203,
+              "action_score": 56.92,
+              "action_tier": "可搭配",
+              "action_reason": "有参考价值，但未达到主推门槛"
+            }
+          ],
           "hedge": []
         },
         "score_reference": [
           {
             "score": "1-1",
-            "probability": 0.1382,
+            "probability": 0.1381,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1088,
+            "probability": 0.1087,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0998,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0997,
+            "probability": 0.0996,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
@@ -390,7 +391,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0718,
+            "probability": 0.0717,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           }
@@ -404,53 +405,24 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 3.723,
+            "sp": 3.681,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.301,
+            "model_prob": 0.3009,
             "market_prob": 0.2891,
-            "fair_sp": 3.322,
-            "implied_prob": 0.2686,
-            "value_gap": 0.0324,
-            "ev": 0.1206,
+            "fair_sp": 3.323,
+            "implied_prob": 0.2717,
+            "value_gap": 0.0293,
+            "ev": 0.1077,
             "risk_score": 34,
             "risk_level": "中低",
-            "kelly": 0.0443,
+            "kelly": 0.0402,
             "stake_pct": 0.01,
             "decision": "可小注",
             "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0866,
-            "raw_model_prob": 0.3074,
-            "market_model_gap": 0.0183,
-            "action_score": 92.21,
-            "action_tier": "主推",
-            "action_reason": "价值、风险和玩法稳定性较均衡"
-          },
-          {
-            "match_id": "AUTO_C8AA7C9935",
-            "play_type": "胜平负",
-            "selection": "胜",
-            "pool_code": "HAD",
-            "single_allowed": true,
-            "allup_allowed": true,
-            "min_legs": 1,
-            "sp": 3.036,
-            "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3559,
-            "market_prob": 0.3546,
-            "fair_sp": 2.81,
-            "implied_prob": 0.3294,
-            "value_gap": 0.0265,
-            "ev": 0.0805,
-            "risk_score": 33,
-            "risk_level": "中低",
-            "kelly": 0.0395,
-            "stake_pct": 0.0099,
-            "decision": "可小注",
-            "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0475,
-            "raw_model_prob": 0.3566,
-            "market_model_gap": 0.002,
-            "action_score": 88.88,
+            "risk_adjusted_score": 0.0737,
+            "raw_model_prob": 0.3073,
+            "market_model_gap": 0.0182,
+            "action_score": 90.53,
             "action_tier": "主推",
             "action_reason": "价值、风险和玩法稳定性较均衡"
           },
@@ -462,26 +434,55 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 3.021,
+            "sp": 3.002,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3431,
-            "market_prob": 0.3563,
-            "fair_sp": 2.914,
-            "implied_prob": 0.331,
-            "value_gap": 0.0121,
-            "ev": 0.0366,
-            "risk_score": 34,
+            "model_prob": 0.3558,
+            "market_prob": 0.3545,
+            "fair_sp": 2.811,
+            "implied_prob": 0.3331,
+            "value_gap": 0.0227,
+            "ev": 0.0681,
+            "risk_score": 33,
             "risk_level": "中低",
-            "kelly": 0.0181,
-            "stake_pct": 0.0045,
+            "kelly": 0.034,
+            "stake_pct": 0.0085,
             "decision": "可小注",
             "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0026,
-            "raw_model_prob": 0.336,
-            "market_model_gap": -0.0203,
-            "action_score": 82.46,
+            "risk_adjusted_score": 0.0351,
+            "raw_model_prob": 0.3565,
+            "market_model_gap": 0.002,
+            "action_score": 87.27,
             "action_tier": "主推",
             "action_reason": "价值、风险和玩法稳定性较均衡"
+          },
+          {
+            "match_id": "AUTO_C8AA7C9935",
+            "play_type": "胜平负",
+            "selection": "胜",
+            "pool_code": "HAD",
+            "single_allowed": true,
+            "allup_allowed": true,
+            "min_legs": 1,
+            "sp": 2.985,
+            "sp_source": "market_h2h_proxy",
+            "model_prob": 0.3433,
+            "market_prob": 0.3565,
+            "fair_sp": 2.913,
+            "implied_prob": 0.335,
+            "value_gap": 0.0083,
+            "ev": 0.0247,
+            "risk_score": 34,
+            "risk_level": "中低",
+            "kelly": 0.0124,
+            "stake_pct": 0.0031,
+            "decision": "观察",
+            "reason": "EV为正但不足玩法门槛",
+            "risk_adjusted_score": -0.0093,
+            "raw_model_prob": 0.3362,
+            "market_model_gap": -0.0203,
+            "action_score": 56.92,
+            "action_tier": "可搭配",
+            "action_reason": "有参考价值，但未达到主推门槛"
           }
         ],
         "compound_packages": [
@@ -491,11 +492,11 @@
               "胜",
               "平"
             ],
-            "hit_prob": 0.6569,
+            "hit_prob": 0.6442,
             "num_bets": 2,
-            "ev": 0.1006,
-            "min_return_sp": 3.036,
-            "max_return_sp": 3.723,
+            "ev": 0.0662,
+            "min_return_sp": 2.985,
+            "max_return_sp": 3.681,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -505,11 +506,11 @@
               "平",
               "负"
             ],
-            "hit_prob": 0.6441,
+            "hit_prob": 0.6567,
             "num_bets": 2,
-            "ev": 0.0786,
-            "min_return_sp": 3.021,
-            "max_return_sp": 3.723,
+            "ev": 0.0879,
+            "min_return_sp": 3.002,
+            "max_return_sp": 3.681,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -519,12 +520,12 @@
               "胜",
               "负"
             ],
-            "hit_prob": 0.699,
+            "hit_prob": 0.6991,
             "num_bets": 2,
-            "ev": 0.0585,
-            "min_return_sp": 3.021,
-            "max_return_sp": 3.036,
-            "decision": "可小注",
+            "ev": 0.0464,
+            "min_return_sp": 2.985,
+            "max_return_sp": 3.002,
+            "decision": "观察",
             "reason": "复选包EV按注数重算"
           },
           {
@@ -811,7 +812,7 @@
       "kickoff": "2026-06-11T00:00:00",
       "sporttery_handicap": null,
       "summary": {
-        "main_lean": "South Korea",
+        "main_lean": "Czech Republic",
         "score_group": [
           "1-1",
           "1-0",
@@ -834,7 +835,7 @@
           "comparison": [
             {
               "dimension": "赛果方向",
-              "main": "South Korea",
+              "main": "Czech Republic",
               "side": "未录入",
               "relation": "无支线对比"
             },
@@ -861,39 +862,39 @@
           "用于国家队近期硬表现修正。缺失时只靠排名，容易低估状态变化。"
         ],
         "gap_level": "一致",
-        "reference": "最终模型倾向 South Korea；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 35.7% / 30.7% / 33.5%；数据状态为 只适合观察，低置信参考。"
+        "reference": "最终模型倾向 Czech Republic；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 33.5% / 30.9% / 35.6%；数据状态为 只适合观察，低置信参考。"
       },
       "market_scenario": {
         "probabilities": {
-          "home": 0.3551,
-          "draw": 0.2898,
-          "away": 0.3552
+          "home": 0.3552,
+          "draw": 0.2901,
+          "away": 0.3547
         },
         "top_scores": [
           {
             "score": "1-1",
-            "probability": 0.1381,
+            "probability": 0.1382,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1087,
+            "probability": 0.1088,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0997,
+            "probability": 0.0998,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0996,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -907,7 +908,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0717,
+            "probability": 0.0718,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -931,27 +932,27 @@
           "exact": [
             {
               "goals": "0",
-              "probability": 0.0996
+              "probability": 0.0997
             },
             {
               "goals": "1",
-              "probability": 0.2085
+              "probability": 0.2086
             },
             {
               "goals": "2",
-              "probability": 0.2645
+              "probability": 0.2647
             },
             {
               "goals": "3",
-              "probability": 0.2019
+              "probability": 0.2017
             },
             {
               "goals": "4",
-              "probability": 0.1266
+              "probability": 0.1265
             },
             {
               "goals": "5",
-              "probability": 0.0613
+              "probability": 0.0612
             },
             {
               "goals": "6",
@@ -965,7 +966,7 @@
           "ranges": [
             {
               "range": "0-1",
-              "probability": 0.3081
+              "probability": 0.3084
             },
             {
               "range": "2-3",
@@ -973,7 +974,7 @@
             },
             {
               "range": "4+",
-              "probability": 0.2255
+              "probability": 0.2252
             }
           ],
           "most_likely": "2",
@@ -981,8 +982,8 @@
           "low_score_risk": "中",
           "high_score_risk": "低"
         },
-        "over_25": 0.4274,
-        "btts": 0.4921,
+        "over_25": 0.4269,
+        "btts": 0.4922,
         "confidence": 48
       },
       "sporttery": {
@@ -997,58 +998,27 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 3.67,
+              "sp": 3.681,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3011,
-              "market_prob": 0.2892,
-              "fair_sp": 3.322,
-              "implied_prob": 0.2725,
-              "value_gap": 0.0286,
-              "ev": 0.1049,
+              "model_prob": 0.3023,
+              "market_prob": 0.2904,
+              "fair_sp": 3.308,
+              "implied_prob": 0.2717,
+              "value_gap": 0.0307,
+              "ev": 0.1129,
               "risk_score": 34,
               "risk_level": "中低",
-              "kelly": 0.0393,
-              "stake_pct": 0.0098,
+              "kelly": 0.0421,
+              "stake_pct": 0.01,
               "decision": "可小注",
               "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0709,
-              "raw_model_prob": 0.3074,
-              "market_model_gap": 0.0182,
-              "action_score": 90.17,
+              "risk_adjusted_score": 0.0789,
+              "raw_model_prob": 0.3087,
+              "market_model_gap": 0.0183,
+              "action_score": 91.24,
               "action_tier": "主推",
               "action_reason": "价值、风险和玩法稳定性较均衡"
             },
-            {
-              "match_id": "AUTO_AE7BF820DC",
-              "play_type": "胜平负",
-              "selection": "胜",
-              "pool_code": "HAD",
-              "single_allowed": true,
-              "allup_allowed": true,
-              "min_legs": 1,
-              "sp": 2.988,
-              "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3565,
-              "market_prob": 0.3552,
-              "fair_sp": 2.805,
-              "implied_prob": 0.3347,
-              "value_gap": 0.0219,
-              "ev": 0.0653,
-              "risk_score": 33,
-              "risk_level": "中低",
-              "kelly": 0.0329,
-              "stake_pct": 0.0082,
-              "decision": "可小注",
-              "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0323,
-              "raw_model_prob": 0.3573,
-              "market_model_gap": 0.0021,
-              "action_score": 86.92,
-              "action_tier": "主推",
-              "action_reason": "价值、风险和玩法稳定性较均衡"
-            }
-          ],
-          "support": [
             {
               "match_id": "AUTO_AE7BF820DC",
               "play_type": "胜平负",
@@ -1057,24 +1027,55 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 2.985,
+              "sp": 3.022,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3424,
-              "market_prob": 0.3556,
-              "fair_sp": 2.921,
-              "implied_prob": 0.335,
-              "value_gap": 0.0074,
-              "ev": 0.0221,
+              "model_prob": 0.3551,
+              "market_prob": 0.3538,
+              "fair_sp": 2.816,
+              "implied_prob": 0.3309,
+              "value_gap": 0.0242,
+              "ev": 0.0731,
+              "risk_score": 33,
+              "risk_level": "中低",
+              "kelly": 0.0361,
+              "stake_pct": 0.009,
+              "decision": "可小注",
+              "reason": "EV达到门槛且风险可控",
+              "risk_adjusted_score": 0.0401,
+              "raw_model_prob": 0.3558,
+              "market_model_gap": 0.002,
+              "action_score": 87.9,
+              "action_tier": "主推",
+              "action_reason": "价值、风险和玩法稳定性较均衡"
+            }
+          ],
+          "support": [
+            {
+              "match_id": "AUTO_AE7BF820DC",
+              "play_type": "胜平负",
+              "selection": "胜",
+              "pool_code": "HAD",
+              "single_allowed": true,
+              "allup_allowed": true,
+              "min_legs": 1,
+              "sp": 3.005,
+              "sp_source": "market_h2h_proxy",
+              "model_prob": 0.3426,
+              "market_prob": 0.3558,
+              "fair_sp": 2.919,
+              "implied_prob": 0.3328,
+              "value_gap": 0.0098,
+              "ev": 0.0295,
               "risk_score": 34,
               "risk_level": "中低",
-              "kelly": 0.0111,
-              "stake_pct": 0.0028,
+              "kelly": 0.0147,
+              "stake_pct": 0.0037,
               "decision": "观察",
               "reason": "EV为正但不足玩法门槛",
-              "risk_adjusted_score": -0.0119,
-              "raw_model_prob": 0.3353,
+              "risk_adjusted_score": -0.0045,
+              "raw_model_prob": 0.3355,
               "market_model_gap": -0.0203,
-              "action_score": 56.56,
+              "action_score": 57.53,
               "action_tier": "可搭配",
               "action_reason": "有参考价值，但未达到主推门槛"
             }
@@ -1084,25 +1085,25 @@
         "score_reference": [
           {
             "score": "1-1",
-            "probability": 0.1382,
+            "probability": 0.1381,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1088,
+            "probability": 0.1087,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0998,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0997,
+            "probability": 0.0996,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
@@ -1114,7 +1115,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0718,
+            "probability": 0.0717,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           }
@@ -1128,53 +1129,24 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 3.67,
+            "sp": 3.681,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3011,
-            "market_prob": 0.2892,
-            "fair_sp": 3.322,
-            "implied_prob": 0.2725,
-            "value_gap": 0.0286,
-            "ev": 0.1049,
+            "model_prob": 0.3023,
+            "market_prob": 0.2904,
+            "fair_sp": 3.308,
+            "implied_prob": 0.2717,
+            "value_gap": 0.0307,
+            "ev": 0.1129,
             "risk_score": 34,
             "risk_level": "中低",
-            "kelly": 0.0393,
-            "stake_pct": 0.0098,
+            "kelly": 0.0421,
+            "stake_pct": 0.01,
             "decision": "可小注",
             "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0709,
-            "raw_model_prob": 0.3074,
-            "market_model_gap": 0.0182,
-            "action_score": 90.17,
-            "action_tier": "主推",
-            "action_reason": "价值、风险和玩法稳定性较均衡"
-          },
-          {
-            "match_id": "AUTO_AE7BF820DC",
-            "play_type": "胜平负",
-            "selection": "胜",
-            "pool_code": "HAD",
-            "single_allowed": true,
-            "allup_allowed": true,
-            "min_legs": 1,
-            "sp": 2.988,
-            "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3565,
-            "market_prob": 0.3552,
-            "fair_sp": 2.805,
-            "implied_prob": 0.3347,
-            "value_gap": 0.0219,
-            "ev": 0.0653,
-            "risk_score": 33,
-            "risk_level": "中低",
-            "kelly": 0.0329,
-            "stake_pct": 0.0082,
-            "decision": "可小注",
-            "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0323,
-            "raw_model_prob": 0.3573,
-            "market_model_gap": 0.0021,
-            "action_score": 86.92,
+            "risk_adjusted_score": 0.0789,
+            "raw_model_prob": 0.3087,
+            "market_model_gap": 0.0183,
+            "action_score": 91.24,
             "action_tier": "主推",
             "action_reason": "价值、风险和玩法稳定性较均衡"
           },
@@ -1186,24 +1158,53 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 2.985,
+            "sp": 3.022,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3424,
-            "market_prob": 0.3556,
-            "fair_sp": 2.921,
-            "implied_prob": 0.335,
-            "value_gap": 0.0074,
-            "ev": 0.0221,
+            "model_prob": 0.3551,
+            "market_prob": 0.3538,
+            "fair_sp": 2.816,
+            "implied_prob": 0.3309,
+            "value_gap": 0.0242,
+            "ev": 0.0731,
+            "risk_score": 33,
+            "risk_level": "中低",
+            "kelly": 0.0361,
+            "stake_pct": 0.009,
+            "decision": "可小注",
+            "reason": "EV达到门槛且风险可控",
+            "risk_adjusted_score": 0.0401,
+            "raw_model_prob": 0.3558,
+            "market_model_gap": 0.002,
+            "action_score": 87.9,
+            "action_tier": "主推",
+            "action_reason": "价值、风险和玩法稳定性较均衡"
+          },
+          {
+            "match_id": "AUTO_AE7BF820DC",
+            "play_type": "胜平负",
+            "selection": "胜",
+            "pool_code": "HAD",
+            "single_allowed": true,
+            "allup_allowed": true,
+            "min_legs": 1,
+            "sp": 3.005,
+            "sp_source": "market_h2h_proxy",
+            "model_prob": 0.3426,
+            "market_prob": 0.3558,
+            "fair_sp": 2.919,
+            "implied_prob": 0.3328,
+            "value_gap": 0.0098,
+            "ev": 0.0295,
             "risk_score": 34,
             "risk_level": "中低",
-            "kelly": 0.0111,
-            "stake_pct": 0.0028,
+            "kelly": 0.0147,
+            "stake_pct": 0.0037,
             "decision": "观察",
             "reason": "EV为正但不足玩法门槛",
-            "risk_adjusted_score": -0.0119,
-            "raw_model_prob": 0.3353,
+            "risk_adjusted_score": -0.0045,
+            "raw_model_prob": 0.3355,
             "market_model_gap": -0.0203,
-            "action_score": 56.56,
+            "action_score": 57.53,
             "action_tier": "可搭配",
             "action_reason": "有参考价值，但未达到主推门槛"
           }
@@ -1215,11 +1216,11 @@
               "胜",
               "平"
             ],
-            "hit_prob": 0.6576,
+            "hit_prob": 0.6449,
             "num_bets": 2,
-            "ev": 0.0851,
-            "min_return_sp": 2.988,
-            "max_return_sp": 3.67,
+            "ev": 0.0711,
+            "min_return_sp": 3.005,
+            "max_return_sp": 3.681,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -1229,11 +1230,11 @@
               "平",
               "负"
             ],
-            "hit_prob": 0.6435,
+            "hit_prob": 0.6574,
             "num_bets": 2,
-            "ev": 0.0636,
-            "min_return_sp": 2.985,
-            "max_return_sp": 3.67,
+            "ev": 0.0929,
+            "min_return_sp": 3.022,
+            "max_return_sp": 3.681,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -1243,12 +1244,12 @@
               "胜",
               "负"
             ],
-            "hit_prob": 0.6989,
+            "hit_prob": 0.6977,
             "num_bets": 2,
-            "ev": 0.0436,
-            "min_return_sp": 2.985,
-            "max_return_sp": 2.988,
-            "decision": "观察",
+            "ev": 0.0513,
+            "min_return_sp": 3.005,
+            "max_return_sp": 3.022,
+            "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
           {
@@ -1535,7 +1536,7 @@
       "kickoff": "2026-06-12T00:00:00",
       "sporttery_handicap": null,
       "summary": {
-        "main_lean": "Canada",
+        "main_lean": "Bosnia & Herzegovina",
         "score_group": [
           "1-1",
           "1-0",
@@ -1558,7 +1559,7 @@
           "comparison": [
             {
               "dimension": "赛果方向",
-              "main": "Canada",
+              "main": "Bosnia & Herzegovina",
               "side": "未录入",
               "relation": "无支线对比"
             },
@@ -1585,39 +1586,39 @@
           "用于国家队近期硬表现修正。缺失时只靠排名，容易低估状态变化。"
         ],
         "gap_level": "一致",
-        "reference": "最终模型倾向 Canada；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 35.5% / 30.7% / 33.7%；数据状态为 只适合观察，低置信参考。"
+        "reference": "最终模型倾向 Bosnia & Herzegovina；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 33.6% / 30.6% / 35.8%；数据状态为 只适合观察，低置信参考。"
       },
       "market_scenario": {
         "probabilities": {
-          "home": 0.3545,
-          "draw": 0.2897,
-          "away": 0.3557
+          "home": 0.3555,
+          "draw": 0.2894,
+          "away": 0.3551
         },
         "top_scores": [
           {
             "score": "1-1",
-            "probability": 0.1381,
+            "probability": 0.1382,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1087,
+            "probability": 0.1088,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0997,
+            "probability": 0.0998,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0996,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -1631,7 +1632,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0717,
+            "probability": 0.0718,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -1655,27 +1656,27 @@
           "exact": [
             {
               "goals": "0",
-              "probability": 0.0996
+              "probability": 0.0997
             },
             {
               "goals": "1",
-              "probability": 0.2085
+              "probability": 0.2086
             },
             {
               "goals": "2",
-              "probability": 0.2645
+              "probability": 0.2647
             },
             {
               "goals": "3",
-              "probability": 0.2019
+              "probability": 0.2017
             },
             {
               "goals": "4",
-              "probability": 0.1266
+              "probability": 0.1265
             },
             {
               "goals": "5",
-              "probability": 0.0613
+              "probability": 0.0612
             },
             {
               "goals": "6",
@@ -1689,7 +1690,7 @@
           "ranges": [
             {
               "range": "0-1",
-              "probability": 0.3081
+              "probability": 0.3084
             },
             {
               "range": "2-3",
@@ -1697,7 +1698,7 @@
             },
             {
               "range": "4+",
-              "probability": 0.2255
+              "probability": 0.2252
             }
           ],
           "most_likely": "2",
@@ -1705,8 +1706,8 @@
           "low_score_risk": "中",
           "high_score_risk": "低"
         },
-        "over_25": 0.4274,
-        "btts": 0.4921,
+        "over_25": 0.4269,
+        "btts": 0.4922,
         "confidence": 48
       },
       "sporttery": {
@@ -1721,53 +1722,24 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 3.711,
+              "sp": 3.709,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3009,
-              "market_prob": 0.2891,
-              "fair_sp": 3.323,
-              "implied_prob": 0.2695,
-              "value_gap": 0.0315,
-              "ev": 0.1168,
+              "model_prob": 0.2996,
+              "market_prob": 0.2878,
+              "fair_sp": 3.338,
+              "implied_prob": 0.2696,
+              "value_gap": 0.03,
+              "ev": 0.1111,
               "risk_score": 34,
               "risk_level": "中低",
-              "kelly": 0.0431,
+              "kelly": 0.041,
               "stake_pct": 0.01,
               "decision": "可小注",
               "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0828,
-              "raw_model_prob": 0.3073,
-              "market_model_gap": 0.0182,
-              "action_score": 91.71,
-              "action_tier": "主推",
-              "action_reason": "价值、风险和玩法稳定性较均衡"
-            },
-            {
-              "match_id": "AUTO_7518AC6934",
-              "play_type": "胜平负",
-              "selection": "胜",
-              "pool_code": "HAD",
-              "single_allowed": true,
-              "allup_allowed": true,
-              "min_legs": 1,
-              "sp": 3.037,
-              "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3546,
-              "market_prob": 0.3532,
-              "fair_sp": 2.82,
-              "implied_prob": 0.3293,
-              "value_gap": 0.0253,
-              "ev": 0.0768,
-              "risk_score": 33,
-              "risk_level": "中低",
-              "kelly": 0.0377,
-              "stake_pct": 0.0094,
-              "decision": "可小注",
-              "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0438,
-              "raw_model_prob": 0.3553,
-              "market_model_gap": 0.0021,
-              "action_score": 88.36,
+              "risk_adjusted_score": 0.0771,
+              "raw_model_prob": 0.3059,
+              "market_model_gap": 0.0181,
+              "action_score": 90.93,
               "action_tier": "主推",
               "action_reason": "价值、风险和玩法稳定性较均衡"
             },
@@ -1779,53 +1751,83 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 2.999,
+              "sp": 3.002,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3445,
-              "market_prob": 0.3577,
-              "fair_sp": 2.903,
-              "implied_prob": 0.3334,
-              "value_gap": 0.011,
-              "ev": 0.0331,
-              "risk_score": 34,
+              "model_prob": 0.3569,
+              "market_prob": 0.3555,
+              "fair_sp": 2.802,
+              "implied_prob": 0.3331,
+              "value_gap": 0.0238,
+              "ev": 0.0714,
+              "risk_score": 33,
               "risk_level": "中低",
-              "kelly": 0.0166,
-              "stake_pct": 0.0042,
+              "kelly": 0.0357,
+              "stake_pct": 0.0089,
               "decision": "可小注",
               "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": -0.0009,
-              "raw_model_prob": 0.3374,
-              "market_model_gap": -0.0203,
-              "action_score": 82.05,
+              "risk_adjusted_score": 0.0384,
+              "raw_model_prob": 0.3576,
+              "market_model_gap": 0.0021,
+              "action_score": 87.73,
               "action_tier": "主推",
               "action_reason": "价值、风险和玩法稳定性较均衡"
             }
           ],
-          "support": [],
+          "support": [
+            {
+              "match_id": "AUTO_7518AC6934",
+              "play_type": "胜平负",
+              "selection": "胜",
+              "pool_code": "HAD",
+              "single_allowed": true,
+              "allup_allowed": true,
+              "min_legs": 1,
+              "sp": 2.992,
+              "sp_source": "market_h2h_proxy",
+              "model_prob": 0.3435,
+              "market_prob": 0.3567,
+              "fair_sp": 2.911,
+              "implied_prob": 0.3342,
+              "value_gap": 0.0093,
+              "ev": 0.0279,
+              "risk_score": 34,
+              "risk_level": "中低",
+              "kelly": 0.014,
+              "stake_pct": 0.0035,
+              "decision": "观察",
+              "reason": "EV为正但不足玩法门槛",
+              "risk_adjusted_score": -0.0061,
+              "raw_model_prob": 0.3364,
+              "market_model_gap": -0.0203,
+              "action_score": 57.34,
+              "action_tier": "可搭配",
+              "action_reason": "有参考价值，但未达到主推门槛"
+            }
+          ],
           "hedge": []
         },
         "score_reference": [
           {
             "score": "1-1",
-            "probability": 0.1382,
+            "probability": 0.1381,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1088,
+            "probability": 0.1087,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0998,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0997,
+            "probability": 0.0996,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
@@ -1837,7 +1839,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0718,
+            "probability": 0.0717,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           }
@@ -1851,53 +1853,24 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 3.711,
+            "sp": 3.709,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3009,
-            "market_prob": 0.2891,
-            "fair_sp": 3.323,
-            "implied_prob": 0.2695,
-            "value_gap": 0.0315,
-            "ev": 0.1168,
+            "model_prob": 0.2996,
+            "market_prob": 0.2878,
+            "fair_sp": 3.338,
+            "implied_prob": 0.2696,
+            "value_gap": 0.03,
+            "ev": 0.1111,
             "risk_score": 34,
             "risk_level": "中低",
-            "kelly": 0.0431,
+            "kelly": 0.041,
             "stake_pct": 0.01,
             "decision": "可小注",
             "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0828,
-            "raw_model_prob": 0.3073,
-            "market_model_gap": 0.0182,
-            "action_score": 91.71,
-            "action_tier": "主推",
-            "action_reason": "价值、风险和玩法稳定性较均衡"
-          },
-          {
-            "match_id": "AUTO_7518AC6934",
-            "play_type": "胜平负",
-            "selection": "胜",
-            "pool_code": "HAD",
-            "single_allowed": true,
-            "allup_allowed": true,
-            "min_legs": 1,
-            "sp": 3.037,
-            "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3546,
-            "market_prob": 0.3532,
-            "fair_sp": 2.82,
-            "implied_prob": 0.3293,
-            "value_gap": 0.0253,
-            "ev": 0.0768,
-            "risk_score": 33,
-            "risk_level": "中低",
-            "kelly": 0.0377,
-            "stake_pct": 0.0094,
-            "decision": "可小注",
-            "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0438,
-            "raw_model_prob": 0.3553,
-            "market_model_gap": 0.0021,
-            "action_score": 88.36,
+            "risk_adjusted_score": 0.0771,
+            "raw_model_prob": 0.3059,
+            "market_model_gap": 0.0181,
+            "action_score": 90.93,
             "action_tier": "主推",
             "action_reason": "价值、风险和玩法稳定性较均衡"
           },
@@ -1909,26 +1882,55 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 2.999,
+            "sp": 3.002,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3445,
-            "market_prob": 0.3577,
-            "fair_sp": 2.903,
-            "implied_prob": 0.3334,
-            "value_gap": 0.011,
-            "ev": 0.0331,
-            "risk_score": 34,
+            "model_prob": 0.3569,
+            "market_prob": 0.3555,
+            "fair_sp": 2.802,
+            "implied_prob": 0.3331,
+            "value_gap": 0.0238,
+            "ev": 0.0714,
+            "risk_score": 33,
             "risk_level": "中低",
-            "kelly": 0.0166,
-            "stake_pct": 0.0042,
+            "kelly": 0.0357,
+            "stake_pct": 0.0089,
             "decision": "可小注",
             "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": -0.0009,
-            "raw_model_prob": 0.3374,
-            "market_model_gap": -0.0203,
-            "action_score": 82.05,
+            "risk_adjusted_score": 0.0384,
+            "raw_model_prob": 0.3576,
+            "market_model_gap": 0.0021,
+            "action_score": 87.73,
             "action_tier": "主推",
             "action_reason": "价值、风险和玩法稳定性较均衡"
+          },
+          {
+            "match_id": "AUTO_7518AC6934",
+            "play_type": "胜平负",
+            "selection": "胜",
+            "pool_code": "HAD",
+            "single_allowed": true,
+            "allup_allowed": true,
+            "min_legs": 1,
+            "sp": 2.992,
+            "sp_source": "market_h2h_proxy",
+            "model_prob": 0.3435,
+            "market_prob": 0.3567,
+            "fair_sp": 2.911,
+            "implied_prob": 0.3342,
+            "value_gap": 0.0093,
+            "ev": 0.0279,
+            "risk_score": 34,
+            "risk_level": "中低",
+            "kelly": 0.014,
+            "stake_pct": 0.0035,
+            "decision": "观察",
+            "reason": "EV为正但不足玩法门槛",
+            "risk_adjusted_score": -0.0061,
+            "raw_model_prob": 0.3364,
+            "market_model_gap": -0.0203,
+            "action_score": 57.34,
+            "action_tier": "可搭配",
+            "action_reason": "有参考价值，但未达到主推门槛"
           }
         ],
         "compound_packages": [
@@ -1938,11 +1940,11 @@
               "胜",
               "平"
             ],
-            "hit_prob": 0.6555,
+            "hit_prob": 0.6431,
             "num_bets": 2,
-            "ev": 0.0968,
-            "min_return_sp": 3.037,
-            "max_return_sp": 3.711,
+            "ev": 0.0695,
+            "min_return_sp": 2.992,
+            "max_return_sp": 3.709,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -1952,11 +1954,11 @@
               "平",
               "负"
             ],
-            "hit_prob": 0.6454,
+            "hit_prob": 0.6565,
             "num_bets": 2,
-            "ev": 0.0749,
-            "min_return_sp": 2.999,
-            "max_return_sp": 3.711,
+            "ev": 0.0913,
+            "min_return_sp": 3.002,
+            "max_return_sp": 3.709,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -1966,12 +1968,12 @@
               "胜",
               "负"
             ],
-            "hit_prob": 0.6991,
+            "hit_prob": 0.7004,
             "num_bets": 2,
-            "ev": 0.055,
-            "min_return_sp": 2.999,
-            "max_return_sp": 3.037,
-            "decision": "可小注",
+            "ev": 0.0496,
+            "min_return_sp": 2.992,
+            "max_return_sp": 3.002,
+            "decision": "观察",
             "reason": "复选包EV按注数重算"
           },
           {
@@ -2258,7 +2260,7 @@
       "kickoff": "2026-06-12T00:00:00",
       "sporttery_handicap": null,
       "summary": {
-        "main_lean": "Paraguay",
+        "main_lean": "USA",
         "score_group": [
           "1-1",
           "1-0",
@@ -2281,7 +2283,7 @@
           "comparison": [
             {
               "dimension": "赛果方向",
-              "main": "Paraguay",
+              "main": "USA",
               "side": "未录入",
               "relation": "无支线对比"
             },
@@ -2308,39 +2310,39 @@
           "用于国家队近期硬表现修正。缺失时只靠排名，容易低估状态变化。"
         ],
         "gap_level": "一致",
-        "reference": "最终模型倾向 Paraguay；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 33.6% / 30.7% / 35.7%；数据状态为 只适合观察，低置信参考。"
+        "reference": "最终模型倾向 USA；比分参考 1-1 / 1-0 / 0-1；去水与特征修正后主/平/客为 35.4% / 31.3% / 33.3%；数据状态为 只适合观察，低置信参考。"
       },
       "market_scenario": {
         "probabilities": {
-          "home": 0.3553,
-          "draw": 0.2897,
-          "away": 0.3551
+          "home": 0.3541,
+          "draw": 0.2913,
+          "away": 0.3546
         },
         "top_scores": [
           {
             "score": "1-1",
-            "probability": 0.1382,
+            "probability": 0.1381,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1088,
+            "probability": 0.1087,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0998,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0997,
+            "probability": 0.0996,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -2354,7 +2356,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0718,
+            "probability": 0.0717,
             "score_group": "常见比分",
             "score_priority": 3,
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
@@ -2378,27 +2380,27 @@
           "exact": [
             {
               "goals": "0",
-              "probability": 0.0997
+              "probability": 0.0996
             },
             {
               "goals": "1",
-              "probability": 0.2086
+              "probability": 0.2085
             },
             {
               "goals": "2",
-              "probability": 0.2647
+              "probability": 0.2645
             },
             {
               "goals": "3",
-              "probability": 0.2017
+              "probability": 0.2019
             },
             {
               "goals": "4",
-              "probability": 0.1265
+              "probability": 0.1266
             },
             {
               "goals": "5",
-              "probability": 0.0612
+              "probability": 0.0613
             },
             {
               "goals": "6",
@@ -2412,7 +2414,7 @@
           "ranges": [
             {
               "range": "0-1",
-              "probability": 0.3084
+              "probability": 0.3081
             },
             {
               "range": "2-3",
@@ -2420,7 +2422,7 @@
             },
             {
               "range": "4+",
-              "probability": 0.2252
+              "probability": 0.2255
             }
           ],
           "most_likely": "2",
@@ -2428,8 +2430,8 @@
           "low_score_risk": "中",
           "high_score_risk": "低"
         },
-        "over_25": 0.4269,
-        "btts": 0.4922,
+        "over_25": 0.4274,
+        "btts": 0.4921,
         "confidence": 48
       },
       "sporttery": {
@@ -2444,53 +2446,24 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 3.732,
+              "sp": 3.645,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3007,
-              "market_prob": 0.2889,
-              "fair_sp": 3.325,
-              "implied_prob": 0.268,
-              "value_gap": 0.0328,
-              "ev": 0.1223,
+              "model_prob": 0.3067,
+              "market_prob": 0.2948,
+              "fair_sp": 3.26,
+              "implied_prob": 0.2743,
+              "value_gap": 0.0324,
+              "ev": 0.1181,
               "risk_score": 34,
               "risk_level": "中低",
-              "kelly": 0.0448,
+              "kelly": 0.0446,
               "stake_pct": 0.01,
               "decision": "可小注",
               "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0883,
-              "raw_model_prob": 0.3071,
-              "market_model_gap": 0.0182,
-              "action_score": 92.42,
-              "action_tier": "主推",
-              "action_reason": "价值、风险和玩法稳定性较均衡"
-            },
-            {
-              "match_id": "AUTO_E11B8E2ECD",
-              "play_type": "胜平负",
-              "selection": "负",
-              "pool_code": "HAD",
-              "single_allowed": true,
-              "allup_allowed": true,
-              "min_legs": 1,
-              "sp": 3.035,
-              "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3565,
-              "market_prob": 0.3552,
-              "fair_sp": 2.805,
-              "implied_prob": 0.3295,
-              "value_gap": 0.0271,
-              "ev": 0.0821,
-              "risk_score": 33,
-              "risk_level": "中低",
-              "kelly": 0.0404,
-              "stake_pct": 0.01,
-              "decision": "可小注",
-              "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0491,
-              "raw_model_prob": 0.3573,
-              "market_model_gap": 0.0021,
-              "action_score": 89.11,
+              "risk_adjusted_score": 0.0841,
+              "raw_model_prob": 0.3132,
+              "market_model_gap": 0.0184,
+              "action_score": 92.04,
               "action_tier": "主推",
               "action_reason": "价值、风险和玩法稳定性较均衡"
             },
@@ -2502,24 +2475,53 @@
               "single_allowed": true,
               "allup_allowed": true,
               "min_legs": 1,
-              "sp": 3.029,
+              "sp": 3.054,
               "sp_source": "market_h2h_proxy",
-              "model_prob": 0.3427,
-              "market_prob": 0.3559,
-              "fair_sp": 2.918,
-              "implied_prob": 0.3301,
-              "value_gap": 0.0126,
-              "ev": 0.0382,
-              "risk_score": 34,
+              "model_prob": 0.353,
+              "market_prob": 0.3518,
+              "fair_sp": 2.833,
+              "implied_prob": 0.3274,
+              "value_gap": 0.0256,
+              "ev": 0.0781,
+              "risk_score": 33,
               "risk_level": "中低",
-              "kelly": 0.0188,
-              "stake_pct": 0.0047,
+              "kelly": 0.038,
+              "stake_pct": 0.0095,
               "decision": "可小注",
               "reason": "EV达到门槛且风险可控",
-              "risk_adjusted_score": 0.0042,
-              "raw_model_prob": 0.3356,
+              "risk_adjusted_score": 0.0451,
+              "raw_model_prob": 0.3537,
+              "market_model_gap": 0.0019,
+              "action_score": 88.49,
+              "action_tier": "主推",
+              "action_reason": "价值、风险和玩法稳定性较均衡"
+            },
+            {
+              "match_id": "AUTO_E11B8E2ECD",
+              "play_type": "胜平负",
+              "selection": "负",
+              "pool_code": "HAD",
+              "single_allowed": true,
+              "allup_allowed": true,
+              "min_legs": 1,
+              "sp": 3.04,
+              "sp_source": "market_h2h_proxy",
+              "model_prob": 0.3402,
+              "market_prob": 0.3534,
+              "fair_sp": 2.939,
+              "implied_prob": 0.3289,
+              "value_gap": 0.0113,
+              "ev": 0.0343,
+              "risk_score": 34,
+              "risk_level": "中低",
+              "kelly": 0.0168,
+              "stake_pct": 0.0042,
+              "decision": "可小注",
+              "reason": "EV达到门槛且风险可控",
+              "risk_adjusted_score": 0.0003,
+              "raw_model_prob": 0.3331,
               "market_model_gap": -0.0203,
-              "action_score": 82.66,
+              "action_score": 82.08,
               "action_tier": "主推",
               "action_reason": "价值、风险和玩法稳定性较均衡"
             }
@@ -2530,25 +2532,25 @@
         "score_reference": [
           {
             "score": "1-1",
-            "probability": 0.1381,
+            "probability": 0.1382,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "1-0",
-            "probability": 0.1087,
+            "probability": 0.1088,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-1",
-            "probability": 0.0997,
+            "probability": 0.0998,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
           {
             "score": "0-0",
-            "probability": 0.0996,
+            "probability": 0.0997,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           },
@@ -2560,7 +2562,7 @@
           },
           {
             "score": "1-2",
-            "probability": 0.0717,
+            "probability": 0.0718,
             "score_group": "常见比分",
             "score_note": "和胜平负、总进球主线一致，可作为比分参考"
           }
@@ -2574,53 +2576,24 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 3.732,
+            "sp": 3.645,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3007,
-            "market_prob": 0.2889,
-            "fair_sp": 3.325,
-            "implied_prob": 0.268,
-            "value_gap": 0.0328,
-            "ev": 0.1223,
+            "model_prob": 0.3067,
+            "market_prob": 0.2948,
+            "fair_sp": 3.26,
+            "implied_prob": 0.2743,
+            "value_gap": 0.0324,
+            "ev": 0.1181,
             "risk_score": 34,
             "risk_level": "中低",
-            "kelly": 0.0448,
+            "kelly": 0.0446,
             "stake_pct": 0.01,
             "decision": "可小注",
             "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0883,
-            "raw_model_prob": 0.3071,
-            "market_model_gap": 0.0182,
-            "action_score": 92.42,
-            "action_tier": "主推",
-            "action_reason": "价值、风险和玩法稳定性较均衡"
-          },
-          {
-            "match_id": "AUTO_E11B8E2ECD",
-            "play_type": "胜平负",
-            "selection": "负",
-            "pool_code": "HAD",
-            "single_allowed": true,
-            "allup_allowed": true,
-            "min_legs": 1,
-            "sp": 3.035,
-            "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3565,
-            "market_prob": 0.3552,
-            "fair_sp": 2.805,
-            "implied_prob": 0.3295,
-            "value_gap": 0.0271,
-            "ev": 0.0821,
-            "risk_score": 33,
-            "risk_level": "中低",
-            "kelly": 0.0404,
-            "stake_pct": 0.01,
-            "decision": "可小注",
-            "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0491,
-            "raw_model_prob": 0.3573,
-            "market_model_gap": 0.0021,
-            "action_score": 89.11,
+            "risk_adjusted_score": 0.0841,
+            "raw_model_prob": 0.3132,
+            "market_model_gap": 0.0184,
+            "action_score": 92.04,
             "action_tier": "主推",
             "action_reason": "价值、风险和玩法稳定性较均衡"
           },
@@ -2632,24 +2605,53 @@
             "single_allowed": true,
             "allup_allowed": true,
             "min_legs": 1,
-            "sp": 3.029,
+            "sp": 3.054,
             "sp_source": "market_h2h_proxy",
-            "model_prob": 0.3427,
-            "market_prob": 0.3559,
-            "fair_sp": 2.918,
-            "implied_prob": 0.3301,
-            "value_gap": 0.0126,
-            "ev": 0.0382,
-            "risk_score": 34,
+            "model_prob": 0.353,
+            "market_prob": 0.3518,
+            "fair_sp": 2.833,
+            "implied_prob": 0.3274,
+            "value_gap": 0.0256,
+            "ev": 0.0781,
+            "risk_score": 33,
             "risk_level": "中低",
-            "kelly": 0.0188,
-            "stake_pct": 0.0047,
+            "kelly": 0.038,
+            "stake_pct": 0.0095,
             "decision": "可小注",
             "reason": "EV达到门槛且风险可控",
-            "risk_adjusted_score": 0.0042,
-            "raw_model_prob": 0.3356,
+            "risk_adjusted_score": 0.0451,
+            "raw_model_prob": 0.3537,
+            "market_model_gap": 0.0019,
+            "action_score": 88.49,
+            "action_tier": "主推",
+            "action_reason": "价值、风险和玩法稳定性较均衡"
+          },
+          {
+            "match_id": "AUTO_E11B8E2ECD",
+            "play_type": "胜平负",
+            "selection": "负",
+            "pool_code": "HAD",
+            "single_allowed": true,
+            "allup_allowed": true,
+            "min_legs": 1,
+            "sp": 3.04,
+            "sp_source": "market_h2h_proxy",
+            "model_prob": 0.3402,
+            "market_prob": 0.3534,
+            "fair_sp": 2.939,
+            "implied_prob": 0.3289,
+            "value_gap": 0.0113,
+            "ev": 0.0343,
+            "risk_score": 34,
+            "risk_level": "中低",
+            "kelly": 0.0168,
+            "stake_pct": 0.0042,
+            "decision": "可小注",
+            "reason": "EV达到门槛且风险可控",
+            "risk_adjusted_score": 0.0003,
+            "raw_model_prob": 0.3331,
             "market_model_gap": -0.0203,
-            "action_score": 82.66,
+            "action_score": 82.08,
             "action_tier": "主推",
             "action_reason": "价值、风险和玩法稳定性较均衡"
           }
@@ -2661,11 +2663,11 @@
               "胜",
               "平"
             ],
-            "hit_prob": 0.6434,
+            "hit_prob": 0.6597,
             "num_bets": 2,
-            "ev": 0.0801,
-            "min_return_sp": 3.029,
-            "max_return_sp": 3.732,
+            "ev": 0.098,
+            "min_return_sp": 3.054,
+            "max_return_sp": 3.645,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -2675,11 +2677,11 @@
               "平",
               "负"
             ],
-            "hit_prob": 0.6572,
+            "hit_prob": 0.6469,
             "num_bets": 2,
-            "ev": 0.1021,
-            "min_return_sp": 3.035,
-            "max_return_sp": 3.732,
+            "ev": 0.0761,
+            "min_return_sp": 3.04,
+            "max_return_sp": 3.645,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
@@ -2689,11 +2691,11 @@
               "胜",
               "负"
             ],
-            "hit_prob": 0.6992,
+            "hit_prob": 0.6932,
             "num_bets": 2,
-            "ev": 0.06,
-            "min_return_sp": 3.029,
-            "max_return_sp": 3.035,
+            "ev": 0.0561,
+            "min_return_sp": 3.04,
+            "max_return_sp": 3.054,
             "decision": "可小注",
             "reason": "复选包EV按注数重算"
           },
